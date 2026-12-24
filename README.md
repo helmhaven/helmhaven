@@ -22,7 +22,7 @@ Helmhaven puts your media, servers and apps on one calm screen.
 
 Proxmox, Portainer, Jellyfin, Seerr, Sonarr, Radarr, Prowlarr, Bazarr and qBittorrent.
 
-Caddy, Cloudflare, Wazuh and CrowdSec can be added, and none of them is needed. Updates are for Debian-based machines on Proxmox, and for Docker apps on them.
+Caddy, Cloudflare, Wazuh and CrowdSec can be added, and none of them is needed. It updates Debian and Ubuntu machines on Proxmox, and the Docker apps on them.
 
 ## License
 
